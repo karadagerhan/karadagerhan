@@ -4,7 +4,11 @@
 
 I'm a London-based bioengineer. I use Python to clean complex datasets, test assumptions, and explain what the results do and don't support.
 
-## Featured project
+## Featured projects
+
+### [Customer segmentation](https://github.com/karadagerhan/cambridge-data-science/blob/main/customer-segmentation/README.md)
+
+A retail analytics mini-project using a fictional teaching dataset. I turned 951,669 order lines into 68,300 customer profiles, identified five buying patterns, and proposed distinct strategies for retention and win-back.
 
 ### [Cancer transcriptomics analysis](https://github.com/karadagerhan/cancer-transcriptomics-analysis)
 
