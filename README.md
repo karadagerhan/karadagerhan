@@ -1,21 +1,21 @@
 # Erhan Karadag
 
-Bioengineer working across biotechnology, data science and machine learning.
+**Data analysis · Applied machine learning · Bioengineering**
 
-I'm currently completing the Cambridge Data Science with Machine Learning & AI Accelerator, alongside developing self-directed projects applying computational methods to biological data.
+I'm a London-based bioengineer. I use Python to clean complex datasets, test assumptions, and explain what the results do and don't support.
 
-My current interests include computational biology, transcriptomics, scientific data analysis and the application of machine learning to biological research.
+## Featured project
 
-## Featured Project
+### [Cancer transcriptomics analysis](https://github.com/karadagerhan/cancer-transcriptomics-analysis)
 
-### Cancer Transcriptomics Analysis
+An independent analysis of gene-expression profiles from 801 tumour samples across five cancer types. I compared clusters found without labels with the known tumour types. Three types formed relatively distinct groups, while breast and lung samples overlapped more.
 
-Exploratory analysis of cancer gene-expression data using Python, PCA and unsupervised learning.
+[Read the findings](https://github.com/karadagerhan/cancer-transcriptomics-analysis#findings) · [Open the notebook](https://github.com/karadagerhan/cancer-transcriptomics-analysis/blob/main/notebooks/01_pilot_clustering.ipynb)
 
-The current pilot analysis examines whether five cancer types can be distinguished from their expression profiles, with the project being extended towards gene-level and pathway-level analysis.
+## Applied data science
 
-[View the project](https://github.com/karadagerhan/cancer-transcriptomics-analysis)
+[Cambridge Data Science with Machine Learning & AI Accelerator](https://github.com/karadagerhan/cambridge-data-science) — coursework in exploratory analysis, segmentation, predictive modelling, time-series forecasting, and text analysis.
 
-## Tools
+**Tools:** Python, pandas, NumPy, SQL, scikit-learn, XGBoost, TensorFlow/Keras, Matplotlib, and Jupyter.
 
-Python · Pandas · NumPy · scikit-learn · TensorFlow · Jupyter · SQL
+[LinkedIn](https://www.linkedin.com/in/erhankaradag)
