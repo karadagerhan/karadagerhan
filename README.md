@@ -1,6 +1,6 @@
 # Erhan Karadag
 
-**Data Analytics & Reporting | Python, SQL & Power BI | Bioengineering**
+**Data Analysis & Applied Machine Learning | Python, SQL & Power BI**
 
 I work with business and scientific data. My projects cover customer behaviour, forecasting and gene expression, with an emphasis on checking the data, making fair comparisons and explaining what the results support.
 
