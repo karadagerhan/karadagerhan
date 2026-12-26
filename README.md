@@ -6,13 +6,13 @@ I work with business and scientific data. My projects cover customer behaviour, 
 
 [LinkedIn](https://www.linkedin.com/in/erhankaradag)
 
-## Featured case studies
+## Featured Projects
 
 | Project | What I did | Explore |
 | :--- | :--- | :--- |
-| **Customer segmentation** | Turned **951,669 order lines** into **68,300 customer profiles**. Identified five buying patterns and proposed retention and win-back strategies using a fictional retail dataset. | [Case study](https://github.com/karadagerhan/cambridge-data-science/blob/main/customer-segmentation/README.md) · [Notebook](https://github.com/karadagerhan/cambridge-data-science/blob/main/customer-segmentation/Karadag_Erhan_CAM_C101_Week_6_Mini_project.ipynb) |
-| **Book-sales forecasting** | Compared seasonal ARIMA, XGBoost, LSTM and hybrids on a **32-week holdout**. Tested whether weekly or monthly forecasts gave lower errors. | [Case study](https://github.com/karadagerhan/cambridge-data-science/blob/main/book-sales-forecasting/README.md) · [Notebook](https://github.com/karadagerhan/cambridge-data-science/blob/main/book-sales-forecasting/Book_Sales_Forecasting_Erhan_Karadag.ipynb) |
-| **Cancer transcriptomics** | Analysed gene expression across **801 tumour samples** and five cancer types. Compared the clusters with known labels and showed where breast and lung samples overlapped. | [Case study](https://github.com/karadagerhan/cancer-transcriptomics-analysis) · [Notebook](https://github.com/karadagerhan/cancer-transcriptomics-analysis/blob/main/notebooks/01_pilot_clustering.ipynb) |
+| **Customer segmentation** | Turned **951,669 order lines** into **68,300 customer profiles**, then used clustering to identify five groups and recommend who to retain or win back in a fictional retail dataset. | [Case study](https://github.com/karadagerhan/cambridge-data-science/blob/main/customer-segmentation/README.md) · [Notebook](https://github.com/karadagerhan/cambridge-data-science/blob/main/customer-segmentation/Karadag_Erhan_CAM_C101_Week_6_Mini_project.ipynb) |
+| **Book-sales forecasting** | Compared seasonal ARIMA, XGBoost, LSTM and hybrids on a **32-week holdout** and found seasonal ARIMA was the strongest standalone weekly model for both titles. | [Case study](https://github.com/karadagerhan/cambridge-data-science/blob/main/book-sales-forecasting/README.md) · [Notebook](https://github.com/karadagerhan/cambridge-data-science/blob/main/book-sales-forecasting/Book_Sales_Forecasting_Erhan_Karadag.ipynb) |
+| **Cancer transcriptomics** | Clustered gene-expression profiles from **801 tumour samples** across five cancer types and found that breast and lung samples were harder to separate. | [Case study](https://github.com/karadagerhan/cancer-transcriptomics-analysis) · [Notebook](https://github.com/karadagerhan/cancer-transcriptomics-analysis/blob/main/notebooks/01_pilot_clustering.ipynb) |
 
 ## More projects
 
